@@ -124,14 +124,14 @@ Sibo Zhu, **Wenyi Wu**, Kun Zhou, Stephen Wang, Biwei Huang
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='images/papers/comem_agent.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[Auto-scaling Continuous Memory for GUI Agent](https://arxiv.org/abs/2510.09038)
+[Design Space for Scaling Continuous Memory in Multimodal Computer-Use Agents](https://arxiv.org/abs/2510.09038)
 
-**Wenyi Wu**⭐️, Kun Zhou, Ruoxin Yuan, Vivian Yu, Stephen Wang, Zhiting Hu, Biwei Huang
+**Wenyi Wu**⭐️, Kun Zhou, Sibo Zhu, Ruoxin Yuan, Vivian Yu, Stephen Wang, Zhiting Hu, Biwei Huang
 
 *arXiv preprint arXiv:2510.09038, 2025*
 
 [**Paper**](https://arxiv.org/abs/2510.09038) / [**Code**](https://github.com/WenyiWU0111/CoMEM-Agent) / [**Dataset**](https://huggingface.co/datasets/WenyiWU0111/CoMEM-agent-memory-trajectories)
-- Encodes each GUI trajectory into fixed-length continuous embeddings (the VLM as its own encoder), sharply cutting context cost while preserving fine-grained visual cues; an auto-scaling data flywheel collects 100k+ trajectories, bringing Qwen2.5-VL-7B to the level of closed-source SOTA agents.
+- Encodes each trajectory into fixed-length continuous embeddings (the VLM as its own encoder) and maps the design space for scaling this memory (in-context samples, memory size, backbone size, embedding count); a low-cost pipeline collects 188K+ trajectories, and Qwen-VL models from 2B to 32B with continuous memory match closed-source agents.
 </div>
 </div>
 
